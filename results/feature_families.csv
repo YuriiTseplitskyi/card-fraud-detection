@@ -1,0 +1,11 @@
+family,columns,share_of_mean_abs_shap
+behaviour,90,0.440
+entity volatility,120,0.122
+email,66,0.120
+frequency,40,0.082
+lifecycle,28,0.064
+graph,17,0.051
+identity volatility,130,0.039
+holder content,21,0.034
+recurring,55,0.026
+anomaly,2,0.023

@@ -1,0 +1,27 @@
+{
+  "users": 395381,
+  "fraud_users": 14932,
+  "unlabelled_users": 169449,
+  "features": 569,
+  "nested_f1": 0.73255,
+  "threshold": 0.55737,
+  "precision": 0.75749,
+  "recall": 0.70935,
+  "pr_auc": 0.81629,
+  "roc_auc": 0.98597,
+  "flagged_fraud": 10592,
+  "flagged_not_fraud": 3391,
+  "missed_fraud": 4340,
+  "f1_with_one_threshold_for_all": 0.73309,
+  "f1_interval_95": [0.7278, 0.7380],
+  "threshold_folds": [
+    {"threshold": 0.5549, "f1": 0.74902},
+    {"threshold": 0.5671, "f1": 0.72087},
+    {"threshold": 0.5549, "f1": 0.74098},
+    {"threshold": 0.5550, "f1": 0.72478},
+    {"threshold": 0.5549, "f1": 0.72708}
+  ],
+  "population_features": {"columns": 196, "share_of_mean_abs_shap": 0.254},
+  "labelled_population_features": {"columns": 120, "share_of_mean_abs_shap": 0.028},
+  "decline_reason_features": {"columns": 16, "share_of_mean_abs_shap": 0.130}
+}

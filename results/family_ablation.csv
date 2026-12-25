@@ -1,0 +1,5 @@
+variant,nested_f1,precision,recall,pr_auc,features,f1_loss,f1_loss_low,f1_loss_high
+final model,0.73255,0.75749,0.70935,0.81629,569,,,
+without e-mail features,0.71531,0.75230,0.68383,0.79878,503,0.01624,0.01269,0.01947
+without graph features,0.72539,0.73642,0.71457,0.80973,552,0.00733,0.00470,0.01012
+without anomaly features,0.73043,0.75366,0.70955,0.81572,567,0.00169,-0.00049,0.00375

@@ -1,0 +1,17 @@
+experiment,change,model,nested_f1,control_f1,kept,added_by_me,source
+03,"card sharing, holder names, first payments",blend,0.6045,,yes,no,experiments/03_graph_entity_pipeline/README.MD
+05,"frequency, rarity and lifecycle features",blend,0.63286,,yes,no,experiments/14_optuna_best_branch/README.MD
+14,Optuna search for LightGBM,blend,0.63645,0.63241,yes,no,experiments/14_optuna_best_branch/README.MD
+21,SVD embedding of shared holder names,blend,0.65034,0.63556,yes,no,experiments/21_graph_embeddings_plus_trees/README.MD
+57,e-mail handle against holder name,blend,0.69112,,yes,no,README.MD
+59,weekly volatility of cards and names,blend,0.70238,0.69394,yes,no,experiments/59_entity_state_volatility_on_email57/README.MD
+62,volatility of mismatched payments only,blend,0.71059,0.70230,yes,no,experiments/62_identity_conditioned_volatility/README.MD
+64,holder-name content features,blend,0.71758,0.70296,yes,yes,experiments/64_hcc_icv_combined_pipeline/README.MD
+71,e-mail alias patterns of holder names,blend,0.72689,0.71936,yes,yes,experiments/71_holder_email_alias_patterns/README.MD
+82b,"three LightGBM seeds, anomaly and cluster ranks",lightgbm x3,0.73120,,yes,yes,experiments/82_bagged_lgbm_on_heap71_feedback/README.MD
+83b,cluster ranks removed: the final model,lightgbm x3,0.73255,0.73120,yes,yes,experiments/83b_heap76_core_seed_family_ablation/README.MD
+82,supervised GraphSAGE score,blend,0.70775,0.71525,no,no,experiments/82_gnn_user_embeddings/README.MD
+84,unsupervised graph network embeddings,blend,0.71471,0.71525,no,no,experiments/84_unsupervised_gnn_embeddings/README.MD
+86,null-importance pruning in its own run,lightgbm x3,0.73520,,no,no,experiments/86_feature_pruning/README.MD
+90,the same pruning on the folds of the final model,lightgbm x3,0.73049,0.73255,no,yes,approach analysis/final_model_selection_report__20260322.md
+89,null-importance pruning of the final model,lightgbm x3,0.72993,0.73255,no,yes,experiments/89_feature_pruning_drop_clustering/README.MD

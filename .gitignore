@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Transaction data, made-up or real, and what a run writes
+/data/
+/out/
+*.parquet
