@@ -1,6 +1,6 @@
 # Card fraud detection
 
-Finds fraudulent users of an online service from their card payments: 569 features per user, three LightGBM models and a threshold chosen for F1. Made by a team of three for the semifinal of the SKELAR x mono AI Competition 2026, semifinal winner.
+Finds fraudulent users of an online service from their card payments: 569 features per user, three LightGBM models and a threshold chosen for F1. Made by a team of three for the SKELAR x mono AI Competition 2026, semifinal winner.
 
 ![Nested F1 grows from 0.605 to 0.733 over ten kept experiments](docs/progress.png)
 
